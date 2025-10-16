@@ -1,6 +1,2 @@
----
-hidden: true
----
-
 # Spot API
 
