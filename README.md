@@ -40,7 +40,7 @@
 
 ### Signed endpoint security <a href="#signed-trade-yu-userdata-endpoint-security" id="signed-trade-yu-userdata-endpoint-security"></a>
 
-* When calling the interface, the signature parameter should be passed in the `X-SIGN` field in the HTTP header.
+* When calling the **Spot API** interface, the signature parameter should be passed in the `X-SIGN` field in the HTTP header.
 * The signature uses the `HMAC SHA256` algorithm. The `API-Secret` corresponding to the API-KEY is used as the `HMAC SHA256` key.
 * The request header of `X-SIGN` is based on `timestamp` + `method` + `requestPath` + `body string` (+ means string connection) as the operation object
 * The value of `timestamp` is the same as the `X-TS` request header, `method` is the request method, and the letters are all uppercase: `GET/POST`
